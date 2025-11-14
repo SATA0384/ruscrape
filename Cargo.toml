@@ -1,12 +1,12 @@
 [package]
 name = "scrape"
-version = "0.1.0"
-edition = "2021"
+version = "0.2.0"
+edition = "2024"
 
 [dependencies]
 reqwest = { version = "0.12", features = ["blocking"] }
-scraper = "0.19"
-anyhow = "*"
+scraper = "0.24"
+anyhow = "1.0"
 
 # Reference
 # https://qiita.com/YoshiTheQiita/items/f66828d61293c75a4585#%E3%81%AF%E3%81%98%E3%82%81%E3%81%AB
