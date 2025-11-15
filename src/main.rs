@@ -7,6 +7,8 @@ use scrape_query::*;
 type ProgramResult = anyhow::Result<(), anyhow::Error>;
 const EXIT_SUCCESS: ProgramResult = Ok(());
 
+// TODO: Use file as input instead of URL: -f | --file
+
 fn main() -> ProgramResult {
   // コマンドライン引数を取得
   let raw_args: Vec<String> = std::env::args().skip(1).collect();
