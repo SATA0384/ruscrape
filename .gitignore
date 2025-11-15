@@ -1,1 +1,7 @@
 /target
+.gitignore
+*.htm
+*.html
+*.jpg
+*.jpeg
+*.png
